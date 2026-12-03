@@ -3,7 +3,7 @@
 Outputs index.html, book/, tips/, shop/, 404.html (and a /men/ redirect) at the repo root (GitHub Pages)."""
 import os, json, html as _h
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V='20261124.2'   # bump to make browsers reload site.css / site.js
+V='20261202.1'   # bump to make browsers reload site.css / site.js
 
 # ------------------------------------------------------------------ settings
 SITE='https://maggilish.com'
@@ -23,7 +23,7 @@ CITY='Modesto, California'
 # Products: (name exactly as Borboleta names it, Borboleta-approved image path under /assets/, product link or '' to use 'url').
 # Program rules: describe appearance only ("longer-looking lashes", never "grows"), no competing lash/brow serums
 # anywhere on the site, use Borboleta's approved images and names unchanged, keep the commission disclosure next to the link.
-BORBOLETA={'url':'', 'products':[]}
+BORBOLETA={'url':'https://borboleta.com/?ref=MAGGILISH', 'products':[]}
 
 I={
  'home':'<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
